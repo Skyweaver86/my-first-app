@@ -5,7 +5,7 @@
   justify-content: space-between;
   gap: 8px 24px;
   padding: 12px 32px;
-  background: #7a1f3d;
+  background: #00704A;          /* Starbucks green */
 }
 
 .brand {
@@ -28,18 +28,18 @@
   display: block;
   padding: 6px 14px;
   border-radius: 6px;
-  color: #f2e8ec;
+  color: #E8F0EC;               /* Soft light green */
   text-decoration: none;
 }
 
 .topnav ul a:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.15);
 }
 
-/* Added by routerLinkActive when the link matches the current URL. */
+/* Active link */
 .topnav ul a.active {
   background: #ffffff;
-  color: #7a1f3d;
+  color: #00704A;               /* Starbucks green text */
   font-weight: bold;
 }
 

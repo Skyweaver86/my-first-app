@@ -1,26 +1,27 @@
-/* Global styles: apply to every component in the application. */
+/* Global styles */
 body {
   margin: 0;
-  color: #252525;
+  color: #1E3932;
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.7;
+  background-color: #F7F5F0;
 }
 
 section {
   margin: 26px 0;
 }
 
-/* Page container, shared by every routed page. */
+/* Page container */
 .resume {
   max-width: 900px;
   margin: 40px auto;
   padding: 0 32px;
 }
 
-/* Shared heading style, used by several components. */
+/* Shared heading style */
 .section-title {
-  color: #7a1f3d;
-  border-bottom: 1px solid #aaaaaa;
+  color: #00704A;
+  border-bottom: 1px solid #c5c5c5;
   padding-bottom: 6px;
   text-transform: uppercase;
   font-size: 1.15rem;

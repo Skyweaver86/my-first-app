@@ -4,7 +4,7 @@
 
 .code {
   margin: 0;
-  color: #7a1f3d;
+  color: #00704A;
   font-size: 5rem;
   font-weight: bold;
   line-height: 1;
@@ -12,6 +12,7 @@
 
 h1 {
   margin-top: 8px;
+  color: #1E3932;
 }
 
 a {
@@ -19,7 +20,11 @@ a {
   margin-top: 12px;
   padding: 8px 16px;
   border-radius: 6px;
-  background: #7a1f3d;
+  background: #00704A;
   color: #ffffff;
   text-decoration: none;
+}
+
+a:hover {
+  background: #1E3932;
 }

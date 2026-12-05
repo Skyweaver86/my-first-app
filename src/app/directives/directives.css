@@ -1,0 +1,90 @@
+h1 {
+  color: #00704A;
+  margin-bottom: 0;
+}
+
+.lead {
+  color: #555555;
+}
+
+.demo {
+  padding: 4px 20px 16px;
+  border: 1px solid #d4d4d4;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.demo code {
+  color: #00704A;
+  text-transform: none;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 16px;
+  background: #00704A;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1E3932;
+}
+
+select {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.ok {
+  color: #00704A;
+}
+
+.muted,
+.hint {
+  color: #777777;
+}
+
+.hint {
+  font-size: 0.9rem;
+}
+
+.tag {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: #E8F0EC;
+  color: #00704A;
+  font-size: 0.8rem;
+}
+
+.levels {
+  padding-left: 20px;
+}
+
+.level {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.beginner {
+  background: #fff4dc;
+  color: #8a5a00;
+}
+
+.intermediate {
+  background: #e7f1fb;
+  color: #1d5a8c;
+}
+
+.advanced {
+  background: #E8F0EC;
+  color: #00704A;
+}
